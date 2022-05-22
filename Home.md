@@ -1,1 +1,1 @@
-See [hyperjs.smrth.dev](https://hyperjs.smrth.dev].
+See [hyperjs.smrth.dev](https://hyperjs.smrth.dev).
